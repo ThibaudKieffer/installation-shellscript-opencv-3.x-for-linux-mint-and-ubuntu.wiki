@@ -6,6 +6,7 @@ This script works on Linux Ubuntu 14.04.2 LTS (Trusty Tahr) and Mint 17.1 (Rebec
 I wrote this script because it's quite long and difficult to install OpenCV correctly.
 
 Launch the script:
+
 `sudo sh opencv-mint_ubuntu.sh`
 
 Modify the parameters of the script if the latest version > 3.0.0-rc1
