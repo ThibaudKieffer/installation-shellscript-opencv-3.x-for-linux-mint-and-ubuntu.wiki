@@ -12,12 +12,13 @@ Launch the script:
 Modify the parameters of the script if the latest version > 3.0.0-rc1
 
 After all was installed, test if OpenCV works with the little program image-conversion.cpp:
+
 `cd Example`
 
 `sudo cmake .`
 
 `sudo make`
 
-./image-conversion lena.jpg lena.png
+`./image-conversion lena.jpg lena.png`
 
 For run your own program you should just modify CMakeLists.txt and replace image-conversion by the program's name.
